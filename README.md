@@ -39,7 +39,7 @@ I enjoy understanding how systems work behind the scenes, solving problems, and 
 
 🌱 Currently learning: <b>Linux & Security+</b>
 
-💻 Current foundation: <b>Frontend Development & Python</b>
+💻 Current foundation: <b>Frontend Development & Python & Network+</b>
 
 🔐 Future focus: <b>ML</b>
 
