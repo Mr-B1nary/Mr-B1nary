@@ -35,9 +35,9 @@ I enjoy understanding how systems work behind the scenes, solving problems, and 
 
 <b>🧠 Quick Facts</b><br><br>
 
-🔭 Currently working on: <b>Python & Backend Development</b>
+🔭 Currently working on: <b>Python & Backend Development & Networking</b>
 
-🌱 Currently learning: <b>Networking / Network+</b>
+🌱 Currently learning: <b>Linux & Security+</b>
 
 💻 Current foundation: <b>Frontend Development & Python</b>
 
