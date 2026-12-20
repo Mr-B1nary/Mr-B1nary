@@ -47,7 +47,7 @@ I enjoy understanding how systems work behind the scenes, solving problems, and 
 
 💬 Ask me about: <b>Python, Web Development, Networking</b>
 
-🎯 Goal: <b>Become a strong Backend Developer.</b>
+🎯 Goal: <b>Become a strong Backend Developer And ML.</b>
 
 <!-- <hr> 
 
